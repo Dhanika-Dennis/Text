@@ -1,4 +1,4 @@
-mport gradio as gr, joblib, os
+import gradio as gr, joblib, os
 model = joblib.load("model.pkl")
 vectorizer = joblib.load("vectorizer.pkl")
 def predict(text):
